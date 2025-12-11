@@ -1,0 +1,20 @@
+name: alphatab
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - r-base=4.5
+  - quarto
+  - numpy
+  - tabpfn
+  - r-sf
+  - r-terra
+  - r-caret
+  - r-randomForest
+  - r-reticulate
+  - r-purrr
+  - r-furrr
+  - r-future
+  - r-progressr
+  - r-pak
+  - r-rmarkdown
